@@ -20,6 +20,8 @@
 
 S-JTSK is the Czech coordinate system  
 
+Data without a stored CRS (e.g. MIKE+ models): see [Missing or wrong CRS](Process/MissingCRS.md).  
+
 
 
 ## Geoserver
